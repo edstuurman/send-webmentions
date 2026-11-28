@@ -1,0 +1,51 @@
+{
+  "name": "send-webmentions",
+  "version": "1.0.0",
+  "description": "Zero-dependency W3C Webmention CLI & library for static sites (Astro, Hugo, 11ty). Discovers endpoints via Link headers & HTML, blocks SSRF, and sends mentions from git diff CI or Markdown files.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Ed Stuurman",
+    "url": "https://www.stuurman.com"
+  },
+  "homepage": "https://github.com/edstuurman/send-webmentions#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edstuurman/send-webmentions.git"
+  },
+  "bugs": {
+    "url": "https://github.com/edstuurman/send-webmentions/issues"
+  },
+  "keywords": [
+    "webmention",
+    "indieweb",
+    "w3c",
+    "static-site",
+    "astro",
+    "hugo",
+    "eleventy",
+    "cli",
+    "zero-dependency"
+  ],
+  "bin": {
+    "send-webmentions": "./bin/send-webmentions.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

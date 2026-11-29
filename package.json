@@ -28,7 +28,7 @@
     "zero-dependency"
   ],
   "bin": {
-    "send-webmentions": "./bin/send-webmentions.mjs"
+    "send-webmentions": "bin/send-webmentions.mjs"
   },
   "exports": {
     ".": {
